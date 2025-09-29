@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Blue Machine - Főoldal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+    }
+
+    /* Felső kék sáv */
+    nav {
+      background-color: #1E90FF;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #FFD700;
+    }
+
+    main {
+      padding: 50px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 50px;
+    }
+
+    /* Termékek egymás mellett */
+    .products {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .product {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 220px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+    }
+
+    .product a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+      font-size: 18px;
+      display: block;
+      margin-top: 10px;
+    }
+
+    .product a:hover {
+      color: #1E90FF;
+    }
+
+    .product img {
+      width: 100%;
+      margin-top: 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="scriptek.html">Scriptek</a>
+    <a href="index.html#options">Főoldal</a>
+    <a href="statusz.html">Státusz</a>
+  </nav>
+
+  <main>
+    <h1>Üdvözöljük!</h1>
+
+    <div class="products" id="options">
+      <div class="product">
+        <a href="executor.html">Blue Machine Executor</a>
+        <img src="executor.png" alt="Blue Machine Executor">
+      </div>
+      <div class="product">
+        <a href="spoofer.html">Blue Machine Spoofer</a>
+        <img src="spoofer.png" alt="Blue Machine Spoofer">
+      </div>
+    </div>
+  </main>
+</body>
+</html>
